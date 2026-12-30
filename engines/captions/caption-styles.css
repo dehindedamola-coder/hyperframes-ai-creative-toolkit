@@ -1,0 +1,18 @@
+.caption-root { position: absolute; inset: 0; pointer-events: none; }
+.caption-group {
+  position: absolute;
+  left: 6.7%;
+  right: 6.7%;
+  text-align: center;
+  font-family: Inter, system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(30px, 5.55vw, 60px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  color: #fff;
+  text-shadow: 0 3px 18px rgba(0,0,0,.92), 0 1px 4px rgba(0,0,0,.98);
+  overflow: visible;
+}
+.caption-word { display: inline-block; transform-origin: center bottom; margin: 0 .08em; }
+.caption-group.hero { font-size: clamp(36px, 6vw, 66px); }
+.caption-group.split { font-size: clamp(28px, 5.2vw, 56px); padding: 10px 24px; }

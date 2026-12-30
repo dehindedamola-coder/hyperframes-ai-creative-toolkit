@@ -1,0 +1,10 @@
+{
+  "name": "hyperframes-ai-creative-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent-oriented toolkit for editable HyperFrames captions and motion graphics",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
